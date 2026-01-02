@@ -1,0 +1,94 @@
+# Backend Python Environment
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*.local
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+*.cover
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+tickets.db
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.fleet/
+
+# Frontend Node Modules & Build
+node_modules/
+dist/
+build/
+.next/
+out/
+.cache/
+
+# Frontend Package Manager
+package-lock.json
+yarn.lock
+bun.lockb
+
+# Frontend Development
+.env.local
+.env.*.local
+.eslintcache
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Misc
+.cache
+.parcel-cache
+.turbo
+dist-ssr
+*.local
+.env*.local
+
+# Python Virtual Environment Cache
+.venv_cache/
+
+# Razorpay and Payment Related
+.razorpay_cache
+
+# Local testing files
+test_output/
+*.test.db
